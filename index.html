@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LockedIn's Tournament Bracket</title>
+<meta name="description" content="Live tournament bracket for NOROSHI.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Yuji+Syuku&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="kanji-bg" aria-hidden="true">狼</div>
+<header class="top">
+  <img class="logo" src="assets/logo.png" alt="NOROSHI">
+  <div class="titles">
+    <h1 id="title">LockedIn's Tournament Bracket</h1>
+    <p id="subtitle"></p>
+  </div>
+  <div class="tools" id="tools" hidden>
+    <button id="btnSetup" class="primary">Enter names</button>
+    <select id="selSize" title="Bracket size"><option value="4">4 players</option><option value="8">8 players</option><option value="16">16 players</option><option value="32">32 players</option></select>
+    <button id="btnPaste">Paste list</button>
+    <button id="btnReset">Reset winners</button>
+    <button id="btnShare">Copy share link</button>
+    <button id="btnExport">Export JSON</button>
+  </div>
+</header>
+<div class="rule"><span></span><i></i><span></span></div>
+<p class="hint" id="hint"></p>
+<main id="scroll"><div id="bracket" role="group" aria-label="Tournament bracket"></div></main>
+<footer>LockedIn · <span id="foot">bracket by LockedIn</span></footer>
+
+<dialog id="dlg">
+  <form method="dialog" id="dlgForm">
+    <h2 id="dlgTitle"></h2>
+    <label id="titleWrap">Title <input id="inTitle" type="text"></label>
+    <textarea id="dlgText" spellcheck="false"></textarea>
+    <p class="small" id="dlgNote"></p>
+    <div class="row"><button value="cancel" formnovalidate>Close</button><button id="dlgOk" value="ok" class="primary">Save</button></div>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
